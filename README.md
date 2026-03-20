@@ -1,2 +1,3 @@
-# smart-cli-tool-btr7
-Automated issue comment bot repository
+# Smart Cli Tool Btr7
+
+Automated issue comment bot repository.
